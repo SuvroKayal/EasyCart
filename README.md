@@ -306,3 +306,48 @@ python test_regression.py
 - **`WELCOME10`**: 10% discount on orders $\ge ₹200$ (Max discount ₹500).
 - **`SAVE50`**: Flat ₹50 discount on orders $\ge ₹499$.
 - **`FREESHIP`**: Free standard shipping on orders $\ge ₹300$ (Standard orders $\ge ₹999$ receive automatic complimentary shipping).
+
+---
+
+## 👥 Meet the People Behind EasyCart
+
+EasyCart is built by a dedicated two-person team combining product vision with technical excellence.
+
+### Team Structure
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/shraddhasingh66.png" width="120" height="120" alt="Shraddha Singh" style="border-radius: 50%; border: 3px solid #E5E7EB;" />
+      <br />
+      <h3>Shraddha Singh</h3>
+      <p><strong>Founder, Sole Owner & Product Designer</strong></p>
+      <p style="font-size: 13px; color: #6B7280;">
+        <strong>Responsibilities:</strong><br />
+        • Product vision & strategy<br />
+        • UI/UX design & visual direction<br />
+        • Product planning & requirements<br />
+        • Business direction & ownership<br />
+        • Overall EasyCart vision
+      </p>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/SuvroKayal.png" width="120" height="120" alt="Suvro Kayal" style="border-radius: 50%; border: 3px solid #E5E7EB;" />
+      <br />
+      <h3>Suvro Kayal</h3>
+      <p><strong>Lead Developer & Technical Architect</strong></p>
+      <p style="font-size: 13px; color: #6B7280;">
+        <strong>Responsibilities:</strong><br />
+        • Software architecture & design<br />
+        • Frontend & backend development<br />
+        • Database engineering & integration<br />
+        • Testing, debugging & deployment<br />
+        • Technical implementation & security
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+**Product vision and design by Shraddha Singh. Developed and deployed by Suvro Kayal.**
